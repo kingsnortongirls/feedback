@@ -4,7 +4,7 @@
   "assessments": {
     "slr1-3": true,
     "slr4-5": true,
-    "slr6-7": false,
+    "slr6-7": true,
     "slr9-10": false,
     "slr11-12": true,
     "slr13": false,
